@@ -1,4 +1,4 @@
-# Retail Store Sales Performance Dashboard (End-to-End ETL & Power BI)
+# Retail Store Sales Performance Dashboard (End-to-End Pandas ETL & Power BI)
 
 ## Project Overview
 This project transforms a raw, intentionally messy retail dataset into an interactive executive dashboard in Power BI. The goal is to track monthly sales performance, month-over-month (MoM) growth dynamics, product category contributions, and customer payment preferences.
